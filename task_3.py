@@ -1,5 +1,4 @@
 
-
 class PointsForPlace:
     @staticmethod
     def get_points_for_place(place):
