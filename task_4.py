@@ -1,5 +1,4 @@
 
-
 class EmployeeSalary():
     hourly_payment = 400
 
